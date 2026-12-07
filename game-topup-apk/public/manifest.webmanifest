@@ -1,0 +1,15 @@
+{
+  "name": "KilatTopUp — Instant Game Top-Up",
+  "short_name": "KilatTopUp",
+  "description": "Top up Mobile Legends, Free Fire and PUBG Mobile in seconds.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#12152a",
+  "theme_color": "#12152a",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
